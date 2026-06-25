@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23fb6000'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-size='52' fill='%23fff' font-weight='bold' font-family='sans-serif'%3EG%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<title>AntiGravity Tuner</title>
+<link rel="preload" href="css/style.css" as="style" onload="this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="css/style.css"></noscript>
+</head>
+<body>
+
+<div class="container">
+  <div class="guitar-wrap" id="guitar">
+    <div class="guitar-glow" id="glow"></div>
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path d="M100,60 C80,60 50,85 50,110 C50,140 70,155 100,155 C130,155 150,140 150,110 C150,85 120,60 100,60Z" fill="#2a2a3e" stroke="#fb6000" stroke-width="2"/>
+      <path d="M100,105 C92,105 85,112 85,120 C85,128 92,133 100,133 C108,133 115,128 115,120 C115,112 108,105 100,105Z" fill="#1a1a2e"/>
+      <path d="M96,60 L104,60 L104,15 C104,12 102,10 100,10 C98,10 96,12 96,15Z" fill="#2a2a3e" stroke="#fb6000" stroke-width="1.5"/>
+      <path d="M94,10 L106,10 L108,2 L92,2Z" fill="#2a2a3e" stroke="#fb6000" stroke-width="1.5"/>
+      <path d="M92,4 L88,4 L88,7 L92,7Z" fill="#fb6000"/>
+      <path d="M92,8 L88,8 L88,11 L92,11Z" fill="#fb6000"/>
+      <path d="M92,12 L88,12 L88,15 L92,15Z" fill="#fb6000"/>
+      <path d="M85,148 L115,148 L115,152 L85,152Z" fill="#fb6000"/>
+      <path d="M97,5 L97,60" stroke="#666" stroke-width=".8" fill="none"/>
+      <path d="M101,5 L101,60" stroke="#666" stroke-width=".8" fill="none"/>
+      <line id="string1" x1="97" y1="5" x2="97" y2="60" stroke="#fb6000" stroke-width="1" opacity="0"/>
+      <line id="string2" x1="101" y1="5" x2="101" y2="60" stroke="#fb6000" stroke-width="1" opacity="0"/>
+    </svg>
+  </div>
+
+  <div id="freq">0.0 Hz</div>
+  <div id="note">--</div>
+  <div id="target">Setel ke D3 (146.8 Hz)</div>
+
+  <div class="meter-wrap">
+    <div class="meter-bg"></div>
+    <div class="meter-indicator" id="indicator"></div>
+  </div>
+  <div id="status">Petik senar gitar..</div>
+
+  <div class="strings" id="strings">
+    <div class="str-btn" data-idx="0">E2</div>
+    <div class="str-btn" data-idx="1">A2</div>
+    <div class="str-btn active" data-idx="2">D3</div>
+    <div class="str-btn" data-idx="3">G3</div>
+    <div class="str-btn" data-idx="4">B3</div>
+    <div class="str-btn" data-idx="5">E4</div>
+  </div>
+
+  <canvas id="eq" width="760" height="72"></canvas>
+
+  <div id="mic"><span class="dot off" id="dot"></span>Mikrofon tidak aktif</div>
+  <button id="permBtn">Izinkan Mikrofon</button>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
